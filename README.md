@@ -10,4 +10,4 @@ Software architect and builder focused on designing and shipping complete system
 #### Collaboration
 Open to **architectural roles, R&D initiatives, B2B consulting, and long-term engineering engagements** — wherever strong ownership, versatility, and practical problem-solving create real value.
 
-* **Contact:** Available in the profile sidebar *(visible to signed-in GitHub users)*.
+* **Contact:** Available via [vpr.systems](https://vpr.systems) (link in the profile sidebar).
